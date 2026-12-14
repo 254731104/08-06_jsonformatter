@@ -1,0 +1,40 @@
+{
+  "_README": "Static configuration for the site. Theme key: jsonfmt-theme.",
+  "brand": {
+    "name": "JSON Formatter Tool",
+    "shortName": "JSON Formatter Tool",
+    "tagline": "Format, validate and explore JSON in seconds",
+    "description": "Free browser-based JSON formatter, validator, minifier, tree viewer, string escape tool and JSON to YAML converter.",
+    "twitterHandle": "",
+    "ogImage": "assets/img/logo.svg",
+    "logoSvg": "assets/img/logo.svg"
+  },
+  "site": {
+    "url": "https://jsonformatter-tool.pages.dev",
+    "localePrefix": false,
+    "defaultLocale": "en-US",
+    "activeLocales": [
+      "en-US"
+    ],
+    "themeStorageKey": "jsonfmt-theme",
+    "storagePrefix": "jsonfmt-"
+  },
+  "adsense": {
+    "publisherId": "",
+    "enabled": false,
+    "_note": "No ad script is injected while enabled is false."
+  },
+  "affiliate": {
+    "_note": "Recommendation links are reserved; only internal links are used.",
+    "links": []
+  },
+  "legal": {
+    "companyName": "",
+    "registeredAddress": "",
+    "contactEmail": ""
+  },
+  "seo": {
+    "jsonLd": true,
+    "hreflang": false
+  }
+}

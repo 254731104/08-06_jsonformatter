@@ -1,0 +1,12 @@
+# JSON Formatter Tool
+
+> Free browser-based JSON formatter, validator, minifier, tree viewer and JSON to YAML converter.
+
+All processing runs locally in the browser. No account, no upload, no network request with user input.
+
+- Main formatter: https://jsonformatter-tool-6ic.pages.dev/
+- Validator with line and column errors: https://jsonformatter-tool-6ic.pages.dev/json-validator.html
+- JSON minifier: https://jsonformatter-tool-6ic.pages.dev/json-minify.html
+- JSON to YAML converter: https://jsonformatter-tool-6ic.pages.dev/json-to-yaml.html
+- FAQ: https://jsonformatter-tool-6ic.pages.dev/faq.html
+- Privacy: https://jsonformatter-tool-6ic.pages.dev/privacy.html

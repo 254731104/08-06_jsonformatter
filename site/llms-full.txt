@@ -1,0 +1,7 @@
+# JSON Formatter Tool — full summary
+
+JSON Formatter Tool is a static, zero-backend website that helps developers work with JSON. The main page parses pasted text with the browser JSON parser, reports the exact line and column of syntax errors, formats output with two spaces, four spaces or tabs, renders a collapsible tree view, minifies documents, escapes and unescapes string literals, copies results, downloads files and loads five sample documents. Invalid input is never persisted. Documents larger than 200 KB are processed in a Web Worker where supported.
+
+The validator page explains common syntax mistakes and includes a broken example. The minify page reports byte savings and explains compact payloads. The JSON to YAML page converts ordinary objects and arrays with two-space indentation and safe quoting, while clearly stating the limits of the subset it implements. Library cards, FAQ, about, contact, privacy, terms and a custom 404 page complete the site. Preferences are stored under the jsonfmt- prefix in local storage. Theme values are auto, light and dark.
+
+Canonical site: https://jsonformatter-tool-6ic.pages.dev/
